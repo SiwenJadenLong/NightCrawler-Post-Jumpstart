@@ -1,0 +1,222 @@
+[gd_scene load_steps=21 format=3 uid="uid://cw2brncu5mcfk"]
+
+[ext_resource type="Script" uid="uid://buxmjfl8wli1f" path="res://Scripts/player.gd" id="1_y0qk3"]
+[ext_resource type="Texture2D" uid="uid://ulorwy8n03rf" path="res://Assets/Lighting Textures/flashlight cone11.png" id="2_3y5cq"]
+[ext_resource type="Texture2D" uid="uid://bljrikmb6onar" path="res://Objects/Player Objects/Placeholder hands.tres" id="3_2i4gt"]
+[ext_resource type="Material" uid="uid://dvd6xihwwjifk" path="res://Assets/Resources/Always Brighttres.tres" id="4_0ad8t"]
+[ext_resource type="Script" uid="uid://ca3kpkp0rjy1k" path="res://Objects/magazine_display.gd" id="5_x20fu"]
+[ext_resource type="PackedScene" uid="uid://j0spu0hfv8rw" path="res://Objects/UI/mag icon.tscn" id="6_slvmq"]
+[ext_resource type="FontFile" uid="uid://bv6vblpogp2mw" path="res://Assets/Resources/Kenyan Coffee Rg.otf" id="7_ng3n2"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ojbdc"]
+radius = 50.0
+
+[sub_resource type="Gradient" id="Gradient_y0qk3"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0, 0.714286)
+colors = PackedColorArray(0, 0, 1, 1, 0, 0, 1, 0)
+metadata/_snap_count = 2
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_3y5cq"]
+gradient = SubResource("Gradient_y0qk3")
+width = 100
+height = 100
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_2i4gt"]
+cull_mode = 1
+polygon = PackedVector2Array(24, -45.6, 16, -49, -10, -50, -30.5, -41, -45.3, -24, -50, -7.4, -50, 7.6, -41, 30.6, -19, 48, 17, 48, 40.1, 32, 50, 7.1, 48, -16.9, 41, -30.5)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_0ad8t"]
+polygon = PackedVector2Array(4.1, -10, -4.1, -10, -4.1, -9.1, -6.1, -9.1, -6.1, -8.1, -7.1, -8.1, -7.1, -7.1, -8.1, -7.1, -8.1, -6.1, -9.1, -6.1, -9.1, -4.1, -10, -4.1, -10, 4.1, -9.1, 4.1, -9.1, 6.1, -8.1, 6.1, -8.1, 7.1, -7.1, 7.1, -7.1, 8.1, -6.1, 8.1, -6.1, 9.1, -4.1, 9.1, -4.1, 10, 4.1, 10, 4.1, 9.1, 6.1, 9.1, 6.1, 8.1, 7.1, 8.1, 7.1, 7.1, 8.1, 7.1, 8.1, 6.1, 9.1, 6.1, 9.1, 4.1, 10, 4.1, 10, -4.1, 9.1, -4.1, 9.1, -6.1, 8.1, -6.1, 8.1, -7.1, 7.1, -7.1, 7.1, -8.1, 6.1, -8.1, 6.1, -9.1, 4.1, -9.1)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_0ar0x"]
+polygon = PackedVector2Array(4.1, -10, -4.1, -10, -4.1, -9.1, -6.1, -9.1, -6.1, -8.1, -7.1, -8.1, -7.1, -7.1, -8.1, -7.1, -8.1, -6.1, -9.1, -6.1, -9.1, -4.1, -10, -4.1, -10, 4.1, -9.1, 4.1, -9.1, 6.1, -8.1, 6.1, -8.1, 7.1, -7.1, 7.1, -7.1, 8.1, -6.1, 8.1, -6.1, 9.1, -4.1, 9.1, -4.1, 10, 4.1, 10, 4.1, 9.1, 6.1, 9.1, 6.1, 8.1, 7.1, 8.1, 7.1, 7.1, 8.1, 7.1, 8.1, 6.1, 9.1, 6.1, 9.1, 4.1, 10, 4.1, 10, -4.1, 9.1, -4.1, 9.1, -6.1, 8.1, -6.1, 8.1, -7.1, 7.1, -7.1, 7.1, -8.1, 6.1, -8.1, 6.1, -9.1, 4.1, -9.1)
+
+[sub_resource type="Gradient" id="Gradient_2i4gt"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0, 0.409091)
+colors = PackedColorArray(0.898438, 1, 0, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_0ad8t"]
+gradient = SubResource("Gradient_2i4gt")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_x20fu"]
+cull_mode = 1
+polygon = PackedVector2Array(-5.1, -18.1, -8.1, -17.1, -10.1, -16.1, -16.1, -10.1, -17.1, -8.1, -18.1, -5.1, -18.1, 5.1, -17.1, 8.1, -16.1, 10.1, -10.1, 16.1, -8.1, 17.1, -5.1, 18.1, 5.1, 18.1, 8.1, 17.1, 10, 16, 16.1, 10.1, 17.1, 8.1, 18.1, 5.1, 18.1, -5.1, 17.1, -8.1, 16.1, -10.1, 10.1, -16.1, 8.1, -17.1, 5.1, -18.1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_2i4gt"]
+font_size = 50
+outline_size = 5
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_slvmq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0ad8t"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_f7am4"]
+font = ExtResource("7_ng3n2")
+font_size = 40
+outline_size = 5
+outline_color = Color(0, 0, 0, 1)
+
+[node name="Player" type="CharacterBody2D"]
+script = ExtResource("1_y0qk3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_ojbdc")
+
+[node name="Legs" type="Node2D" parent="."]
+
+[node name="Body" type="Node2D" parent="."]
+
+[node name="body" type="Sprite2D" parent="Body"]
+texture_filter = 1
+texture = SubResource("GradientTexture2D_3y5cq")
+
+[node name="PointLight2D" type="PointLight2D" parent="Body"]
+light_mask = 7
+position = Vector2(50, 0)
+scale = Vector2(2, 4)
+energy = 1.5
+shadow_enabled = true
+shadow_filter = 1
+shadow_filter_smooth = 1.0
+shadow_item_cull_mask = 3
+texture = ExtResource("2_3y5cq")
+offset = Vector2(1000, 0)
+
+[node name="LightOccluder2D2" type="LightOccluder2D" parent="Body"]
+occluder = SubResource("OccluderPolygon2D_2i4gt")
+occluder_light_mask = 3
+
+[node name="Hands" type="Node2D" parent="."]
+
+[node name="Left Hand" type="Sprite2D" parent="Hands"]
+position = Vector2(60, -36)
+texture = ExtResource("3_2i4gt")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="Hands/Left Hand"]
+visible = false
+occluder = SubResource("OccluderPolygon2D_0ad8t")
+
+[node name="Right Hand" type="Sprite2D" parent="Hands"]
+position = Vector2(60, 36)
+texture = ExtResource("3_2i4gt")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="Hands/Right Hand"]
+visible = false
+occluder = SubResource("OccluderPolygon2D_0ar0x")
+
+[node name="Held Item" type="Node2D" parent="."]
+
+[node name="Head" type="Node2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="Head"]
+texture = SubResource("GradientTexture2D_0ad8t")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="Head"]
+occluder = SubResource("OccluderPolygon2D_x20fu")
+occluder_light_mask = 2
+
+[node name="Holstered items" type="Node2D" parent="."]
+
+[node name="Player Indicators" type="Control" parent="."]
+light_mask = 0
+z_index = 1
+z_as_relative = false
+custom_minimum_size = Vector2(1000, 1000)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="State" type="Label" parent="Player Indicators"]
+material = ExtResource("4_0ad8t")
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -0.5
+offset_top = -34.5
+offset_right = 0.5
+offset_bottom = 34.5
+grow_horizontal = 2
+grow_vertical = 2
+label_settings = SubResource("LabelSettings_2i4gt")
+horizontal_alignment = 1
+
+[node name="Player Com" type="Panel" parent="Player Indicators"]
+material = SubResource("ShaderMaterial_slvmq")
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -125.0
+offset_top = -125.0
+offset_right = 125.0
+offset_bottom = 125.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_0ad8t")
+
+[node name="Magazines" type="HBoxContainer" parent="Player Indicators/Player Com"]
+layout_direction = 2
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -85.0
+offset_top = -50.0
+offset_right = 85.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = -10
+alignment = 1
+script = ExtResource("5_x20fu")
+
+[node name="current_mag" parent="Player Indicators/Player Com/Magazines" instance=ExtResource("6_slvmq")]
+layout_mode = 2
+
+[node name="RD Count" type="Label" parent="Player Indicators/Player Com/Magazines/current_mag"]
+texture_filter = 1
+material = ExtResource("4_0ad8t")
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -18.0
+offset_top = -25.0
+offset_right = 22.0
+offset_bottom = 24.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "30"
+label_settings = SubResource("LabelSettings_f7am4")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(0.8, 0.8)
+process_callback = 0
+position_smoothing_enabled = true
+position_smoothing_speed = 15.0
+editor_draw_limits = true
+
+[node name="AudioListener2D" type="AudioListener2D" parent="Camera2D"]
+current = true
+
+[editable path="Player Indicators/Player Com/Magazines/current_mag"]
